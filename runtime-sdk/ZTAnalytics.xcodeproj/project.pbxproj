@@ -1,0 +1,144 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		99B7C4E52B8B456B00A7D9E6 /* ZTAnalytics.m in Sources */ = {isa = PBXBuildFile; fileRef = 99B7C4E42B8B456B00A7D9E6 /* ZTAnalytics.m */; };
+		99B7C4E72B8B456B00A7D9E6 /* ZTSwizzleEngine.m in Sources */ = {isa = PBXBuildFile; fileRef = 99B7C4E62B8B456B00A7D9E6 /* ZTSwizzleEngine.m */; };
+		99B7C4E92B8B456B00A7D9E6 /* ZTScreenTracker.m in Sources */ = {isa = PBXBuildFile; fileRef = 99B7C4E82B8B456B00A7D9E6 /* ZTScreenTracker.m */; };
+		99B7C4EB2B8B456B00A7D9E6 /* ZTInteractionTracker.m in Sources */ = {isa = PBXBuildFile; fileRef = 99B7C4EA2B8B456B00A7D9E6 /* ZTInteractionTracker.m */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		99B7C4E12B8B456B00A7D9E6 /* ZTAnalytics.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = ZTAnalytics.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		99B7C4E32B8B456B00A7D9E6 /* ZTAnalytics.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ZTAnalytics.h; sourceTree = "<group>"; };
+		99B7C4E42B8B456B00A7D9E6 /* ZTAnalytics.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ZTAnalytics.m; sourceTree = "<group>"; };
+		99B7C4E62B8B456B00A7D9E6 /* ZTSwizzleEngine.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = Core/ZTSwizzleEngine.m; sourceTree = "<group>"; };
+		99B7C4E82B8B456B00A7D9E6 /* ZTScreenTracker.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = Tracking/ZTScreenTracker.m; sourceTree = "<group>"; };
+		99B7C4EA2B8B456B00A7D9E6 /* ZTInteractionTracker.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = Tracking/ZTInteractionTracker.m; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		99B7C4DE2B8B456B00A7D9E6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		99B7C4D82B8B456B00A7D9E6 = {isa = PBXGroup; children = ( 99B7C4E22B8B456B00A7D9E6 /* ZTAnalytics */, 99B7C4E02B8B456B00A7D9E6 /* Products */, ); sourceTree = "<group>"; };
+		99B7C4E02B8B456B00A7D9E6 /* Products */ = {isa = PBXGroup; children = ( 99B7C4E12B8B456B00A7D9E6 /* ZTAnalytics.framework */, ); name = Products; sourceTree = "<group>"; };
+		99B7C4E22B8B456B00A7D9E6 /* ZTAnalytics */ = {isa = PBXGroup; children = ( 99B7C4E32B8B456B00A7D9E6 /* ZTAnalytics.h */, 99B7C4E42B8B456B00A7D9E6 /* ZTAnalytics.m */, 99B7C4E62B8B456B00A7D9E6 /* ZTSwizzleEngine.m */, 99B7C4E82B8B456B00A7D9E6 /* ZTScreenTracker.m */, 99B7C4EA2B8B456B00A7D9E6 /* ZTInteractionTracker.m */, ); path = ZTAnalytics; sourceTree = "<group>"; };
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		99B7C4DF2B8B456B00A7D9E6 /* ZTAnalytics */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 99B7C4F02B8B456B00A7D9E6 /* Build configuration list for PBXNativeTarget "ZTAnalytics" */;
+			buildPhases = (
+				99B7C4DC2B8B456B00A7D9E6 /* Sources */,
+				99B7C4DD2B8B456B00A7D9E6 /* Frameworks */,
+				99B7C4DE2B8B456B00A7D9E6 /* Headers */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ZTAnalytics;
+			productName = ZTAnalytics;
+			productReference = 99B7C4E12B8B456B00A7D9E6 /* ZTAnalytics.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		99B7C4D92B8B456B00A7D9E6 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 1300;
+				ORGANIZATIONNAME = "Manus AI";
+				TargetAttributes = {
+					99B7C4DF2B8B456B00A7D9E6 = {
+						CreatedOnToolsVersion = 13.0;
+					};
+				};
+			};
+			buildConfigurationList = 99B7C4DC2B8B456B00A7D9E6 /* Build configuration list for PBXProject "ZTAnalytics" */;
+			compatibilityVersion = "Xcode 13.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 99B7C4D82B8B456B00A7D9E6;
+			productRefGroup = 99B7C4E02B8B456B00A7D9E6 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				99B7C4DF2B8B456B00A7D9E6 /* ZTAnalytics */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		99B7C4DC2B8B456B00A7D9E6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				99B7C4E52B8B456B00A7D9E6 /* ZTAnalytics.m in Sources */,
+				99B7C4E72B8B456B00A7D9E6 /* ZTSwizzleEngine.m in Sources */,
+				99B7C4E92B8B456B00A7D9E6 /* ZTScreenTracker.m in Sources */,
+				99B7C4EB2B8B456B00A7D9E6 /* ZTInteractionTracker.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		99B7C4ED2B8B456B00A7D9E6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_NAME = ZTAnalytics;
+			};
+			name = Debug;
+		};
+		99B7C4EE2B8B456B00A7D9E6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_NAME = ZTAnalytics;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		99B7C4DC2B8B456B00A7D9E6 /* Build configuration list for PBXProject "ZTAnalytics" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				99B7C4ED2B8B456B00A7D9E6 /* Debug */,
+				99B7C4EE2B8B456B00A7D9E6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		99B7C4F02B8B456B00A7D9E6 /* Build configuration list for PBXNativeTarget "ZTAnalytics" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				99B7C4ED2B8B456B00A7D9E6 /* Debug */,
+				99B7C4EE2B8B456B00A7D9E6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 99B7C4D92B8B456B00A7D9E6 /* Project object */;
+}

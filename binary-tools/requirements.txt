@@ -1,0 +1,9 @@
+# Binary Tools Requirements
+# Python 3.11+
+
+# No external dependencies required - uses only Python standard library
+# All Mach-O parsing and manipulation is implemented from scratch
+
+# Optional: For enhanced binary analysis
+# macholib==1.16.3
+# lief==0.14.1
